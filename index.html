@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nonita Komputer - Jual Beli Laptop, HP, PS, Printer & Jasa Service</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #050a1a;
+      color: #e0e0e0;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #001f3f, #0074d9, #00d4ff);
+      color: white;
+      padding: 70px 20px;
+      text-align: center;
+      border-bottom: 3px solid #00d4ff;
+    }
+    header h1 { font-size: 3.2em; margin-bottom: 10px; text-shadow: 0 0 15px #00d4ff; }
+    header p { font-size: 1.2em; }
+    nav {
+      background: #0a0f1e;
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 2px solid #0074d9;
+    }
+    nav a {
+      color: #00d4ff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 0.3s;
+    }
+    nav a:hover { color: white; text-shadow: 0 0 10px #00d4ff; }
+    .container {
+      padding: 60px 20px;
+      max-width: 1300px;
+      margin: auto;
+    }
+    h2 {
+      color: #00d4ff;
+      border-bottom: 3px solid #0074d9;
+      padding-bottom: 12px;
+      margin-bottom: 30px;
+      text-align: center;
+      font-size: 2em;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      margin-top: 20px;
+    }
+    .card {
+      background: #0f1729;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 0 20px rgba(0,116,217,0.3);
+      text-align: center;
+      transition: all 0.4s;
+      border: 1px solid #1a2a4a;
+    }
+    .card:hover { transform: translateY(-10px); box-shadow: 0 0 30px rgba(0,212,255,0.6); border-color: #00d4ff; }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 12px;
+      border: 2px solid #0074d9;
+    }
+    .kategori {
+      background: #0074d9;
+      color: white;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.8em;
+      display: inline-block;
+      margin-bottom: 8px;
+    }
+    .harga { color: #00d4ff; font-size: 1.3em; font-weight: bold; margin: 8px 0; }
+    .btn-wa { 
+      display: inline-block;
+      background: #25D366; 
+      color: white;
+      padding: 12px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 10px;
+      transition: all 0.3s;
+    }
+    .btn-wa:hover { box-shadow: 0 0 15px #25D366; transform: scale(1.05); }
+    .layanan {
+      background: #0f1729;
+      padding: 25px;
+      border-radius: 15px;
+      margin: 15px 0;
+      box-shadow: 0 0 20px rgba(0,116,217,0.2);
+      border-left: 5px solid #00d4ff;
+    }
+    .kontak-box {
+      background: #0f1729;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,116,217,0.3);
+      text-align: center;
+      border: 1px solid #1a2a4a;
+    }
+    footer {
+      background: #000;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      margin-top: 60px;
+      border-top: 3px solid #0074d9;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>⚡ NONITA KOMPUTER ⚡</h1>
+    <p>Jual Beli Laptop, Komputer, HP, PS, Printer + Jasa Service & Instalasi</p>
+  </header>
+
+  <nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#hardware">Hardware</a>
+    <a href="#jasa">Jasa Service</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+
+  <div class="container">
+    
+    <section id="beranda">
+      <h2>Selamat Datang di NONITA KOMPUTER</h2>
+      <p style="text-align:center; font-size:1.1em;">
+        Solusi lengkap IT kamu! <br>
+        Kami jual <b>Laptop, Komputer, HP, Playstation, Printer</b> + 
+        <b>Jasa Service & Instalasi Software</b> Bergaransi.
+        <br> Cepat, Rapi, Harga Bersaing, Area Cikarang & Sekitarnya
+      </p>
+    </section>
+
+    <section id="hardware">
+      <h2>🛒 PRODUK HARDWARE</h2>
+      <div class="grid">
+        
+        <div class="card">
+          <span class="kategori">LAPTOP</span>
+          <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400" alt="Laptop Gaming">
+          <h3>Laptop Gaming & Kantor</h3>
+          <p>Asus, Lenovo, Acer, HP. Baru & Bekas Bergaransi</p>
+          <p class="harga">Mulai Rp 3.500.000</p>
+          <a href="https://wa.me/6285894133294?text=Halo%20mau%20tanya%20Laptop" class="btn-wa">Tanya via WA</a>
+        </div>
+
+        <div class="card">
+          <span class="kategori">KOMPUTER</span>
+          <img src="https://images.unsplash.com/photo-1587202372775-ea3a3oco5e2e?w=400" alt="PC Rakitan">
+          <h3>PC Rakitan & PC Set</h3>
+          <p>PC Gaming, PC Kantor, PC Desain. Bisa Custom</p>
+          <p class="harga">Mulai Rp 4.000.000</p>
+          <a href="https://wa.me/6285894133294?text=Halo%20mau%20tanya%20PC" class="btn-wa">Tanya via WA</a>
+        </div>
+
+        <div class="card">
+          <span class="kategori">HANDPHONE</span>
+          <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400" alt="Smartphone">
+          <h3>Handphone Android & iPhone</h3>
+          <p>Samsung, Oppo, Vivo, iPhone. Baru & Second</p>
+          <p class="harga">Mulai Rp 1.500.000</p>
+          <a href="https://wa.me/6285894133294?text=Halo%20mau%20tanya%20HP" class="btn-wa">Tanya via WA</a>
+        </div>
+
+        <div class="card">
+          <span class="kategori">PLAYSTATION</span>
+          <img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=400" alt="Playstation">
+          <h3>Playstation PS4 & PS5</h3>
+          <p>Konsol, Stik, Kaset Game. Garansi Toko</p>
+          <p class="harga">Mulai Rp 3.800.000</p>
+          <a href="https://wa.me/6285894133294?text=Halo%20mau%20tanya%20PS" class="btn-wa">Tanya via WA</a>
+        </div>
+
+        <div class="card">
+          <span class="kategori">PRINTER</span>
+          <img src="https://images.unsplash.com/photo-1612817159945-195b6ebc30cd?w=400" alt="Printer">
+          <h3>Printer Epson, Canon, HP</h3>
+          <p>Printer Inkjet, Laser, Print Scan Copy</p>
+          <p class="harga">Mulai Rp 800.000</p>
+          <a href="https://wa.me/6285894133294?text=Halo%20mau%20tanya%20Printer" class="btn-wa">Tanya via WA</a>
+        </div>
+
+        <div class="card">
+          <span class="kategori">AKSESORIS</span>
+          <img src="https://images.unsplash.com/photo-1541140532154-bbfe44a1b724?w=400" alt="Aksesoris">
+          <h3>Aksesoris Komputer & HP</h3>
+          <p>Keyboard, Mouse, Headset, Charger, Kabel, dll</p>
+          <p class="harga">Mulai Rp 50.000</p>
+          <a href="https://wa.me/6285894133294?text=Halo%20mau%20pesan%20Aksesoris" class="btn-wa">Pesan via WA</a>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="jasa">
+      <h2>⚙️ JASA SERVICE & INSTALASI</h2>
+      
+      <div class="layanan">
+        <h3>🔧 Service Hardware</h3>
+        <p>Service Laptop, Komputer, Printer, HP. Ganti LCD, Keyboard, Baterai, dll</p>
+        <p class="harga">Cek Kerusakan Gratis</p>
+      </div>
+
+      <div class="layanan">
+        <h3>💻 Instalasi Software</h3>
+        <p>Instal Ulang Windows 10/11, Microsoft Office, Antivirus, Aplikasi Desain, Game</p>
+        <p class="harga">Mulai Rp 50.000</p>
+      </div>
+
+      <div class="layanan">
+        <h3>⚡ Optimasi & Upgrade</h3>
+        <p>Upgrade RAM, SSD, VGA. Bersih virus & percepat kinerja PC/Laptop</p>
+        <p class="harga">Mulai Rp 75.000</p>
+      </div>
+
+      <div class="layanan">
+        <h3>📱 Service Handphone</h3>
+        <p>Ganti LCD, Baterai, Flash, Unlock, Instal Aplikasi</p>
+        <p class="harga">Tergantung Kerusakan</p>
+      </div>
+
+      <p style="text-align:center; margin-top:20px;"><b>✅ GARANSI 7 HARI UNTUK SEMUA JASA!</b></p>
+    </section>
+
+    <section id="kontak">
+      <h2>📞 HUBUNGI KAMI</h2>
+      <div class="kontak-box">
+        <p style="font-size:1.1em;">Butuh tanya stok atau booking service? Chat kami sekarang!</p><br>
+        <p>📱 <b>WhatsApp</b>: <a href="https://wa.me/6285894133294" style="color:#00d4ff;">0858-9413-3294</a></p>
+        <p>📸 <b>Instagram</b>: <a href="https://instagram.com/nonita_komputer" style="color:#00d4ff;" target="_blank">@nonita_komputer</a></p>
+        <p>📧 <b>Email</b>: <a href="mailto:rifdahstore12@gmail.com" style="color:#00d4ff;">rifdahstore12@gmail.com</a></p>
+        <p>📍 <b>Lokasi</b>: Cikarang, Jawa Barat</p>
+        <p>🕘 <b>Jam Buka</b>: Senin - Sabtu | 09.00 - 20.00 WIB</p><br>
+        <a href="https://wa.me/6285894133294" class="btn-wa" style="font-size:18px;">CHAT ADMIN SEKARANG</a>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2026 NONITA KOMPUTER</p>
+    <p>Jual Beli & Service Laptop, Komputer, HP, PS, Printer Terpercaya</p>
+  </footer>
+
+</body>
+</html>
